@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Tokens and sensitive data
+config/tokens/*.txt
+
+# Output data
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.DS_Store
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
